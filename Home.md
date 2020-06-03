@@ -154,11 +154,18 @@ After that please unzip and copy it in your migrated app nutget folder, then con
 
 ## How to migrated SKS ##
 
+**Download WEPMAP Demos from here**
+
+ [WebMap Demos](https://collaboration.artinsoft.com/tfs/Product/Product/_git/WebMAPDemos)
+
 **Download from here the las version of Migration Tool**
+ [Migration Tool build](\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool)
 
- \\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
+**In case of the problems** 
+[WFNetConversionTool Please go the next link.](\\buildartifactory\tempartifacts) 
+* With the db copy and paste in the out code migratedtool **Orders**
+* With the config copy and paste in **SKS.exe.config**
 
- \\\buildartifactory\tempartifacts 
 
 
 
