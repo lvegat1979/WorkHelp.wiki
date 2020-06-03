@@ -182,9 +182,11 @@ and go to chrome and open http://localhost:5000
 **In case of the problems** 
 
 [WFNetConversionTool Please go the next link.] \\\buildartifactory\tempartifacts
-Issue sql
+
+_**Issue sql**_
 * Copy **\\buildartifactory\tempartifacts\SKS.exe.config** and paste in ..skdsout4\sks\bin\Debug\net461
-Issue DB
+
+_**Issue DB**_
 * Copy **\\buildartifactory\tempartifacts\Orders** and paste in ..skdsout4\sks
 
 And go to chrome and open http://localhost:5000 it again it should run.
