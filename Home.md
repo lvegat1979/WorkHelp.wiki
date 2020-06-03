@@ -152,7 +152,7 @@ After that please unzip and copy it in your migrated app nutget folder, then con
 ## References Documentation
 [WebMap Documentation](https://artinsoft.sharepoint.com/sites/LGC-Dev/Documentos%20compartidos/General/Phase%201%20-%20Compilation%20Delivery/LGC-NextGen-Accounting-Compilation-ReleaseNote-20200117.pdf?CT=1587158918683&OR=ItemsView) This is a documentation releated to the some tips, some commands, nutgets. Was created by Esteban.
 
-## How to migrated SKS ##
+## How to migrate SKS ##
 
 **Download WEPMAP Demos from here GIT Repo**
  [WebMap Demos](https://collaboration.artinsoft.com/tfs/Product/Product/_git/WebMAPDemos)
@@ -186,6 +186,10 @@ Issue sql
 * Copy **\\buildartifactory\tempartifacts\SKS.exe.config** and paste in ..skdsout4\sks\bin\Debug\net461
 Issue DB
 * Copy **\\buildartifactory\tempartifacts\Orders** and paste in ..skdsout4\sks
+
+### Running TC's
+
+Open the next solution.
 
 
 ***
