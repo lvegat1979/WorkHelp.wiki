@@ -155,9 +155,10 @@ After that please unzip and copy it in your migrated app nutget folder, then con
 ## How to migrated SKS ##
 
 **Download from here the las version of Migration Tool**
- \\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
 
- \\buildartifactory\tempartifacts 
+ \\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
+
+ \\\buildartifactory\tempartifacts 
 
 
 
