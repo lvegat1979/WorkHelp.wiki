@@ -155,20 +155,24 @@ After that please unzip and copy it in your migrated app nutget folder, then con
 ## How to migrated SKS ##
 
 **Download WEPMAP Demos from here GIT Repo**
-
  [WebMap Demos](https://collaboration.artinsoft.com/tfs/Product/Product/_git/WebMAPDemos)
 
-In this repo there are a file:  C:\SandBox\Work\Mobilize\Projects\LGC\WebMAPDemos\conv.ps1
-**Open with Windows PowerShell**
+**Download from here the lastest version of Migration Tool**
+ [Migration Tool build] \\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
 
-**Change the next in yellow color**
+Open the file where you downloaded, the repo of demo **Open with Windows PowerShell** administration mode, ..\WebMAPDemos\conv.ps1
+
+**Change the following lines in yellow color**
 
 ![Feature](https://github.com/lvegat1979/WorkHelp/blob/master/roothMigration.PNG)
 
-**Download from here the las version of Migration Tool**
- [Migration Tool build] \\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
+
+
+
+
 
 **In case of the problems** 
+
 [WFNetConversionTool Please go the next link.] \\\buildartifactory\tempartifacts
 * With the db copy and paste in the out code migratedtool **Orders**
 * With the config copy and paste in **SKS.exe.config**
