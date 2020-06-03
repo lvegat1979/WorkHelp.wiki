@@ -182,8 +182,13 @@ and go to chrome and open http://localhost:5000
 **In case of the problems** 
 
 [WFNetConversionTool Please go the next link.] \\\buildartifactory\tempartifacts
-* With the db copy and paste in the out code migratedtool **Orders**
-* With the config copy and paste in **SKS.exe.config**
+Issue sql
+* Copy **\\buildartifactory\tempartifacts\SKS.exe.config** and paste in ..skdsout4\sks\bin\Debug\net461
+Issue DB
+* Copy **\\buildartifactory\tempartifacts\Orders** and paste in ..skdsout4\sks
+
+
+***
 
 
 
