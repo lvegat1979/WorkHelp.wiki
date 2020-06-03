@@ -167,11 +167,16 @@ Open the file where you downloaded, the repo of demo **Open with Windows PowerSh
 ![Paths](https://github.com/lvegat1979/WorkHelp/blob/master/roothMigration.PNG)
 
 
-**Running SKS**
+**Running SKS** and sending the output path as parameter
 
-![Feature](https://github.com/lvegat1979/WorkHelp/blob/master/runningSks.PNG), sending the output path as parameter
+![Feature](https://github.com/lvegat1979/WorkHelp/blob/master/runningSks.PNG). 
 
 
+_**Please open a cmd **_ and go to ouput folder. And please do like the following path. 
+
+![Feature](https://github.com/lvegat1979/WorkHelp/blob/master/runexe.PNG). 
+
+and go to chrome and open 
 
 **In case of the problems** 
 
@@ -180,7 +185,7 @@ Open the file where you downloaded, the repo of demo **Open with Windows PowerSh
 * With the config copy and paste in **SKS.exe.config**
 
 
-
+http://localhost:5000
 
 [Angular for heroes](
 https://angular.io/tutorial) This manual is basic information how angular works.
