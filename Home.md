@@ -192,7 +192,7 @@ And go to chrome and open http://localhost:5000 it again it should run.
 ### Running TC's
 Open the next solution with visual studio ..WebMAPDemos\test\ui\DemoWFNet\SKS
 
-And configure TCP.Settings(Run it just one time) and running
+And configure TCP.Settings(Run it just one time) and running (Remember has it running http://localhost:5000 )
 
 ***
 
