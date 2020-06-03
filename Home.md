@@ -176,7 +176,8 @@ _**Please open a cmd **_ and go to ouput folder. And please do like the followin
 
 ![Feature](https://github.com/lvegat1979/WorkHelp/blob/master/runexe.PNG). 
 
-and go to chrome and open 
+and go to chrome and open http://localhost:5000
+
 
 **In case of the problems** 
 
@@ -185,7 +186,6 @@ and go to chrome and open
 * With the config copy and paste in **SKS.exe.config**
 
 
-http://localhost:5000
 
 [Angular for heroes](
 https://angular.io/tutorial) This manual is basic information how angular works.
