@@ -164,10 +164,12 @@ Open the file where you downloaded, the repo of demo **Open with Windows PowerSh
 
 **Change the following lines in yellow color**
 
-![Feature](https://github.com/lvegat1979/WorkHelp/blob/master/roothMigration.PNG)
+![Paths](https://github.com/lvegat1979/WorkHelp/blob/master/roothMigration.PNG)
 
 
+**Running SKS**
 
+![Feature](https://github.com/lvegat1979/WorkHelp/blob/master/runningSks.PNG), sending the output path as parameter
 
 
 
