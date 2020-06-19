@@ -202,7 +202,7 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 
 `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
 
-`nuget.exe locals all -clear
+`nuget.exe locals all -clear`
 
 
 [Angular for heroes](
