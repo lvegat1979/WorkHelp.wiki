@@ -201,6 +201,7 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 ## Commands 
 
 `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
+
 `nuget.exe locals all -clear
 
 
