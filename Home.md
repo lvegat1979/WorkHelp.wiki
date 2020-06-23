@@ -25,7 +25,7 @@ Please run the follow command in any console for configuration.
 
 ### Folder to download build of WebMap Conversion Tool
 
-	\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
+	\\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
 	
 Please run the following commands in any console. In case that you want to run locally the migration tool.
 
@@ -41,7 +41,7 @@ Please run the following commands in any console. In case that you want to run l
 
 ## Deploy or Build Folder
 
-\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
+\\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
 
 ## Running Migration Tool
 
@@ -184,10 +184,10 @@ and go to chrome and open http://localhost:5000
 [WFNetConversionTool Please go the next link.] \\\buildartifactory\tempartifacts
 
 _**Issue sql**_
-* Copy **\\buildartifactory\tempartifacts\SKS.exe.config** and paste in ..skdsout4\sks\bin\Debug\net461
+* Copy **\\\buildartifactory\tempartifacts\SKS.exe.config** and paste in ..skdsout4\sks\bin\Debug\net461
 
 _**Issue DB**_
-* Copy **\\buildartifactory\tempartifacts\Orders** and paste in ..skdsout4\sks
+* Copy **\\\buildartifactory\tempartifacts\Orders** and paste in ..skdsout4\sks
 
 And go to chrome and open http://localhost:5000 it again it should run.
 
