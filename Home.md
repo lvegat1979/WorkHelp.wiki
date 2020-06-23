@@ -25,7 +25,7 @@ Please run the follow command in any console for configuration.
 
 ### Folder to download build of WebMap Conversion Tool
 
-	\\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
+	\\BUILDARTIFACTORY\WebMAPWinforms\Product\Mobilize.WFNetConversionTool
 	
 Please run the following commands in any console. In case that you want to run locally the migration tool.
 
