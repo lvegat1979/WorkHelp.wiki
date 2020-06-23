@@ -202,9 +202,17 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 
 `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
 
+`Set-ExecutionPolicy -Scope:process Unrestricted`
+
 `nuget.exe locals all -clear`
 
 `npm set registry http://ais-build-w7:81/npm/Frontend/`
+
+`npm install -g @angular/cli`
+
+Update the npm configuration's registry key. This is required to resolve Mobilize's packages.
+`npm config set registry https://www.myget.org/F/mobilizewebmap/auth/cfeb4e18-2fa8-40ee-b
+c72-875a45a66c86/npm/`
 
 [Angular for heroes](
 https://angular.io/tutorial) This manual is basic information how angular works.
