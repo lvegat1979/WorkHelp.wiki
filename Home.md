@@ -204,6 +204,7 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 
 `nuget.exe locals all -clear`
 
+`npm set registry http://ais-build-w7:81/npm/Frontend/`
 
 [Angular for heroes](
 https://angular.io/tutorial) This manual is basic information how angular works.
