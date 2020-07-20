@@ -198,6 +198,14 @@ Open the next solution with visual studio ..WebMAPDemos\test\ui\DemoWFNet\SKS
 And configure TCP.Settings(Run it just one time) and running (Remember has it running http://localhost:5000 )
 
 ***
+### VBNET.MIGRATION TOOL
+
+\\\BUILDARTIFACTORY\VBNet\Product\Mobilize.VBNet.ConversionTool\0.1.1-rc.37\drop
+  
+
+`Mobilize.VBNet2CSharp.Runner.exe -i "D:\GitRepos\LocalGovernment-src\NextGenDevelopment.sln" -o "D:\GitRepos\migracionNueva"`
+
+
 
 ## Commands 
 
