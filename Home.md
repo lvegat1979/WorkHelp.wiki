@@ -45,7 +45,7 @@ Please run the following commands in any console. In case that you want to run l
 
 ## Running Migration Tool
 
-	cmd=> CmdRunner\release\net461\wfnetct.exe -i  "..\UICheckBox\UICheckBox.sln" -o "..\Example\UICheckBoxOut3" -l "..\Example\InternalWebMap.lic" -c "..\LGC\Example\webmap.config"
+	cmd=> bin\CmdRunner\Debug\net462\wfnetct.exe  -i "C:\ws\LGC\Code\IC\CustomCellUserControl\CustomCellUserControl.sln" -o "C:\ws\LGC\Code\IC\CustomCellUserControl\out26"  -c "C:\ws\WebMap\WFNetJanus\tests\Config\webmap.config"    --TargetFrx=Net4x
 	
 	-i = Solution to migrate
 	-o = Output folder
