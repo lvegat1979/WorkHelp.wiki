@@ -184,14 +184,6 @@ and go to chrome and open http://localhost:5000
 
 [WFNetConversionTool Please go the next link.] \\\buildartifactory\tempartifacts
 
-_**Issue sql**_
-* Copy **\\\buildartifactory\tempartifacts\SKS.exe.config** and paste in ..skdsout4\sks\bin\Debug\net461
-
-_**Issue DB**_
-* Copy **\\\buildartifactory\tempartifacts\Orders** and paste in ..skdsout4\sks
-
-And go to chrome and open http://localhost:5000 it again it should run.
-
 ### Running TC's
 Open the next solution with visual studio ..WebMAPDemos\test\ui\DemoWFNet\SKS
 
@@ -200,10 +192,8 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 ***
 ### VBNET.MIGRATION TOOL
 
-\\\BUILDARTIFACTORY\VBNet\Product\Mobilize.VBNet.ConversionTool\0.1.1-rc.37\drop
   
-
-`Mobilize.VBNet2CSharp.Runner.exe -i "D:\GitRepos\LocalGovernment-src\NextGenDevelopment.sln" -o "D:\GitRepos\migracionNueva"`
+`bin\CmdRunner\Debug\net462\wfnetct.exe  -i "C:\ws\LGC\Code\IC\CustomCellUserControl\CustomCellUserControl.sln" -o "C:\ws\LGC\Code\IC\CustomCellUserControl\out26"  -c "C:\ws\WebMap\WFNetJanus\tests\Config\webmap.config"    --TargetFrx=Net4x
 
 
 
