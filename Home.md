@@ -211,6 +211,8 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 
 `taskkill /F /IM MSBuild.exe`
 
+`mstsc.exe /v:xps-ldulate /f /multimon`
+
 Update the npm configuration's registry key. This is required to resolve Mobilize's packages.
 `npm config set registry https://www.myget.org/F/mobilizewebmap/auth/cfeb4e18-2fa8-40ee-b
 c72-875a45a66c86/npm/`
