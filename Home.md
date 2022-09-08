@@ -217,7 +217,7 @@ Update the npm configuration's registry key. This is required to resolve Mobiliz
 `npm config set registry https://www.myget.org/F/mobilizewebmap/auth/cfeb4e18-2fa8-40ee-b
 c72-875a45a66c86/npm/`
 
-##Just in case you have problems getting mobilize version.
+## Just in case you have problems getting mobilize version.
 `Delete temp => 
  `    Window Button
   `   run %temp%
