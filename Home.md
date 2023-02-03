@@ -217,6 +217,26 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 
 `start borreme.txt`
 
+
+
+First, turn off compression:
+
+`git config --global core.compression 0`
+
+Next, let's do a partial clone to truncate the amount of info coming down:git clone --depth 1 <repo_URI>When that works, go into the new directory and retrieve the rest of the clone:
+
+`git fetch --unshallow `
+
+or, alternately,
+
+`git fetch --depth=2147483647`
+
+Now, do a regular 
+
+`pull:git pull --all`
+
+
+
 Update the npm configuration's registry key. This is required to resolve Mobilize's packages.
 `npm config set registry https://www.myget.org/F/mobilizewebmap/auth/cfeb4e18-2fa8-40ee-b
 c72-875a45a66c86/npm/`
