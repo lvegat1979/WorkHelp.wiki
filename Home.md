@@ -219,6 +219,8 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 
 
 
+***
+
 First, turn off compression:
 
 `git config --global core.compression 0`
