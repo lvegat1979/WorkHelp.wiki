@@ -220,6 +220,7 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 
 
 ***
+git config --system core.longpaths true
 
 First, turn off compression:
 
