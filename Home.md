@@ -217,6 +217,7 @@ And configure TCP.Settings(Run it just one time) and running (Remember has it ru
 
 `start borreme.txt`
 
+`npm config get registry list`
 
 
 ***
